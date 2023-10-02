@@ -1,4 +1,4 @@
-This is a summary of all of Vortex's commands. Arguments surrounded by ! are required.
+This is a summary of all of MasterBot's commands. Arguments surrounded by ! are required.
 
 📜 General Commands !about Shows information about the bot, including its version number, some features, and a few statistics.
 

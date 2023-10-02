@@ -20,7 +20,7 @@ This is a summary of all of MasterBot's commands. Arguments surrounded by ! are 
 
 !unban <@users or user IDs...> [reason] Unbans users.
 
-!clean Cleans all messages in the current channel matching the given parameters. See [Cleaning Messages](https://github.com/jagrosh/Vortex/wiki/Cleaning-Messages) for more detailed information about this command.
+!clean Cleans all messages in the current channel matching the given parameters.
 
 📜 Music Commands
 
